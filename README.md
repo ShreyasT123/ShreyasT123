@@ -215,6 +215,7 @@ Benchmarked identical Transformer decoder blocks &amp; ResNet50 across <b>PyTorc
 ## ✍️ Writing & Notes
 
 <!-- BLOG-POST-LIST:START -->
+- [I Wanted macOS-Grade Design on Windows. So I Built a GPU-Native GUI Framework in Rust.](https://medium.com/@shreyasthale54/i-wanted-macos-grade-design-on-windows-so-i-built-a-gpu-native-gui-framework-in-rust-dca9aefa67a1?source=rss-09746a879064------2)
 - [Building a Lighroom Clone: Ditching Adobe in Rust](https://medium.com/@shreyasthale54/building-a-lighroom-clone-ditching-adobe-in-rust-ea95c8598909?source=rss-09746a879064------2)
 <!-- BLOG-POST-LIST:END -->
 
