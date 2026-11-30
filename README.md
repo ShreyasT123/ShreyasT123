@@ -206,17 +206,17 @@ Benchmarked identical Transformer decoder blocks &amp; ResNet50 across <b>PyTorc
 
 <div align="center">
 
-### Languages & Systems
+### Languages
 
-<img src="https://skillicons.dev/icons?i=py,cpp,rust,java,ts,js,linux,cmake&perline=8&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,cpp,rust,java,ts&perline=8&theme=dark" />
 
 ### AI / ML, Graphics & Data
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,threejs,postgres,mongodb,redis&perline=8&theme=dark" />
+<img src="https://skillicons.dev/icons?i=pytorch,postgres,redis&perline=8&theme=dark" />
 
 ### Backend, Full Stack & Cloud Infrastructure
 
-<img src="https://skillicons.dev/icons?i=fastapi,django,flask,nextjs,react,angular,nodejs,tailwind,docker,kubernetes,aws,azure,git,githubactions&perline=7&theme=dark" />
+<img src="https://skillicons.dev/icons?i=fastapi,django,nextjs,react,angular,nodejs,docker,kubernetes,azure,git&perline=7&theme=dark" />
 
 <br/>
 
