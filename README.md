@@ -202,41 +202,27 @@ Benchmarked identical Transformer decoder blocks &amp; ResNet50 across <b>PyTorc
 </details>
 
 <br/>
-
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-**Languages & Systems**
+### Languages & Systems
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,rust,java,ts,js,linux,cmake&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,cpp,rust,java,ts,js,linux,cmake&theme=light" />
-  <img src="https://skillicons.dev/icons?i=py,cpp,rust,java,ts,js,linux,cmake&theme=dark" alt="Languages and Systems" />
-</picture>
+<img src="https://skillicons.dev/icons?i=py,cpp,rust,java,ts,js,linux,cmake&perline=8&theme=dark" />
 
-<br/><br/>
+### AI / ML, Graphics & Data
 
-**AI / ML, Graphics & Data**
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,threejs,postgres,mongodb,redis&perline=8&theme=dark" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,threejs,postgres,mongodb,redis&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,threejs,postgres,mongodb,redis&theme=light" />
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,threejs,postgres,mongodb,redis&theme=dark" alt="AI ML Graphics and Data" />
-</picture>
+### Backend, Full Stack & Cloud Infrastructure
+
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask,nextjs,react,angular,nodejs,tailwind,docker,kubernetes,aws,azure,git,githubactions&perline=7&theme=dark" />
 
 <br/>
-<sub><b>Also working with:</b> Hugging Face · LangGraph · Amazon Bedrock · ONNX Runtime · NVIDIA Triton · TensorRT · JAX/XLA · WGPU · TimescaleDB</sub>
 
-<br/><br/>
+**Also working with**
 
-**Backend, Full Stack & Cloud/Infra**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,django,flask,nextjs,react,angular,nodejs,tailwind,docker,kubernetes,aws,azure,git,githubactions&perline=7&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,django,flask,nextjs,react,angular,nodejs,tailwind,docker,kubernetes,aws,azure,git,githubactions&perline=7&theme=light" />
-  <img src="https://skillicons.dev/icons?i=fastapi,django,flask,nextjs,react,angular,nodejs,tailwind,docker,kubernetes,aws,azure,git,githubactions&perline=7&theme=dark" alt="Backend Full Stack and Cloud" />
-</picture>
+Hugging Face · LangGraph · Amazon Bedrock · ONNX Runtime · NVIDIA Triton · TensorRT · JAX/XLA · WGPU · TimescaleDB
 
 </div>
 
