@@ -1,3 +1,5 @@
+# GitHub Profile README — Updated
+
 <!-- HEADER BANNER -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e1b4b,100:312e81&height=210&section=header&text=Shreyas%20Thale&fontSize=54&fontColor=f8fafc&fontAlignY=38&desc=AI%20Systems%20%E2%80%A2%20ML%20Infrastructure%20%E2%80%A2%20Systems%20Programming&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="Shreyas Thale Banner" />
@@ -6,7 +8,7 @@
 <!-- DYNAMIC TYPING SUBTITLE -->
 <div align="center">
   <a href="https://github.com/ShreyasT123">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&lines=Final+Year+Computer+Engineering+%40+FCRIT+%2727;Software+Engineer+Intern+%40+InfinityPool+Finnotech;Former+ML+Research+Intern+%40+IIT+Bombay+(WaVE+Lab);Building+Halation+(Rust+%2B+WGPU)%2C+Agentic+AI+%26+ML+Runtimes" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&lines=Final+Year+Computer+Engineering+%40+FCRIT+%2727;Software+Engineer+Intern+%40+InfinityPool+Finnotech;Former+ML+Research+Intern+%40+IIT+Bombay+(WaVE+Lab);Building+Cadmium%2C+Halation%2C+Tessa+%26+ML+Systems" alt="Typing SVG" />
   </a>
 </div>
 
@@ -42,7 +44,7 @@
       <ul>
         <li>🤖 <b>Agentic AI &amp; LLMs:</b> Multi-agent orchestration, RAG &amp; Bedrock/LangGraph workflows</li>
         <li>⚡ <b>ML Infrastructure:</b> Compiler optimizations (Triton, TensorRT, XLA), ONNX &amp; C++ runtimes</li>
-        <li>🦀 <b>Systems &amp; Graphics:</b> Rust, WGPU shaders, C++ lock-free systems &amp; memory allocators</li>
+        <li>🦀 <b>Systems &amp; Graphics:</b> Rust, GPU rendering, WGPU shaders, C++ systems programming</li>
         <li>📈 <b>Quant &amp; FinTech:</b> Volatility modeling, options backtesting &amp; high-throughput pipelines</li>
       </ul>
     </td>
@@ -57,12 +59,12 @@ grad: B.Tech Computer Engineering '27
 highlights:
   - "🏆 Finalist — AWS Impact X Challenge (IITB)"
   - "📄 Published — IEEE ICCES 2024 (SuperPOS)"
-  - "🦀 Building — Halation (Lightroom in Rust)"
+  - "🦀 Building — Cadmium, Halation & Tessa"
 
 focus_2026:
-  - Compiler-aware ML &amp; GPU acceleration
-  - Distributed AI inference &amp; Ray / K8s
-  - Low-latency quantitative &amp; systems engineering
+  - Compiler-aware ML & GPU acceleration
+  - Distributed AI inference & Ray / K8s
+  - Low-latency quantitative & systems engineering
       </pre>
     </td>
   </tr>
@@ -120,6 +122,19 @@ focus_2026:
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>⚙️ <a href="https://github.com/ShreyasT123/Cadmium">Cadmium</a></h3>
+      <p><i>GPU-native, cross-platform desktop GUI framework built from scratch in Rust</i></p>
+      <ul>
+        <li>Custom <b>Xune rendering engine</b> built on WGPU and WGSL, without WebViews, Chromium, or native widget wrappers.</li>
+        <li>Reactive widget architecture using a retained generational arena, fine-grained signals, and a three-stage STATE → LAYOUT → PAINT invalidation pipeline.</li>
+        <li>Custom Liquid Glass rendering with optical refraction, chromatic dispersion, backdrop diffusion, and GPU-rendered typography.</li>
+        <li>Cross-platform architecture targeting Windows, Linux, and macOS.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/ShreyasT123/Cadmium"><code>Repo ↗</code></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🎨 <a href="https://github.com/ShreyasT123/halation">Halation</a></h3>
       <p><i>Lightroom-class photo editor &amp; color grader built from scratch in Rust</i></p>
       <ul>
@@ -130,6 +145,20 @@ focus_2026:
       <p>
         <a href="https://github.com/ShreyasT123/halation"><code>Repo ↗</code></a> ·
         <a href="https://medium.com/@shreyasthale54/building-a-lighroom-clone-ditching-adobe-in-rust-ea95c8598909"><code>Architecture Article ↗</code></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🪟 <a href="https://github.com/ShreyasT123/Tessa">Tessa</a></h3>
+      <p><i>High-performance, customizable Windows desktop UI inspired by Arch Linux, Hyprland, and modern tiling window managers</i></p>
+      <ul>
+        <li>Developer-focused desktop interface built around precision, fluidity, and deep customization.</li>
+        <li>Inspired by the workflows and aesthetics of Hyprland, GlazeWM, and Komorebi.</li>
+        <li>Explores bringing modern tiling-window-manager-inspired desktop experiences to Windows.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/ShreyasT123/Tessa"><code>Repo ↗</code></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -162,8 +191,9 @@ focus_2026:
 
 <details>
 <summary><b>⚡ Expand Technical Deep-Dive: ML Compiler &amp; Hardware Optimization Benchmarks</b></summary>
-<br/>
+
 Benchmarked identical Transformer decoder blocks &amp; ResNet50 across <b>PyTorch</b>, <b>TensorFlow</b>, and <b>JAX</b> on NVIDIA GPUs and Google TPUs to evaluate compiler-level gains over eager execution:
+
 <ul>
   <li><code>torch.compile + Triton</code> — 2–3× inference/training speedup over eager PyTorch</li>
   <li><code>PyTorch + TensorRT (FP16)</code> — Major deployment throughput &amp; GPU-count reduction</li>
